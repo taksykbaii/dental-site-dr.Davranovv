@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { Phone, MapPin, Clock, Menu, X, Instagram, MessageCircle } from 'lucide-react';
+import { Menu, X, MessageCircle } from 'lucide-react';
+import { useState, useEffect } from 'react';
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -14,21 +14,18 @@ const Header = () => {
   }, []);
 
   const navLinks = [
-    { name: 'Услуги', href: '#services' },
+    { name: 'Возможности', href: '#services' },
+    { name: 'Как это работает', href: '#how-it-works' },
     { name: 'Цены', href: '#prices' },
-    { name: 'Отзывы', href: '#reviews' },
-    { name: 'Галерея', href: '#gallery' },
+    { name: 'FAQ', href: '#faq' },
     { name: 'Контакты', href: '#contact' },
   ];
 
   return (
     <header className={`fixed w-full z-50 transition-all duration-300 ${isScrolled ? 'bg-white shadow-md py-2' : 'bg-transparent py-4'}`}>
       <div className="container mx-auto px-4 md:px-6 flex justify-between items-center">
-        <a href="#" className="flex flex-col">
-          <span className={`text-2xl font-serif font-bold tracking-wider ${isScrolled ? 'text-premium-accent' : 'text-premium-accent'}`}>
-            DR. DAVRANOV
-          </span>
-          <span className="text-[10px] uppercase tracking-[0.2em] text-premium-gold font-semibold">Стоматологическая клиника</span>
+        <a href="#" className="flex items-center">
+          <img src="/images/logo.png" alt="RevFlow" className="h-10 w-auto" />
         </a>
 
         {/* Desktop Nav */}
@@ -37,24 +34,25 @@ const Header = () => {
             <a
               key={link.name}
               href={link.href}
-              className="text-sm font-medium uppercase tracking-widest hover:text-premium-gold transition-colors"
+              className="text-sm font-medium uppercase tracking-widest hover:text-revflow-blue transition-colors"
             >
               {link.name}
             </a>
           ))}
           <a
-            href="https://wa.me/77711625532"
+            href="https://wa.me/77711419277"
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-premium-gold text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-premium-accent transition-all duration-300"
+            className="bg-revflow-blue text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:opacity-90 transition-all duration-300 flex items-center"
           >
-            Записаться
+            <MessageCircle className="mr-2 h-4 w-4" />
+            Связаться
           </a>
         </nav>
 
         {/* Mobile Menu Toggle */}
         <button
-          className="md:hidden text-premium-accent"
+          className="md:hidden text-revflow-blue"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
         >
           {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
@@ -75,11 +73,12 @@ const Header = () => {
             </a>
           ))}
           <a
-            href="https://wa.me/77711625532"
-            className="bg-premium-gold text-white text-center py-3 rounded-md font-bold mt-2"
+            href="https://wa.me/77711419277"
+            className="bg-revflow-blue text-white text-center py-3 rounded-md font-bold mt-2 flex items-center justify-center"
             onClick={() => setIsMobileMenuOpen(false)}
           >
-            Записаться на приём
+             <MessageCircle className="mr-2 h-5 w-5" />
+            WhatsApp
           </a>
         </div>
       </div>

@@ -7,9 +7,31 @@
 }
 
 body {
-  @apply bg-premium-light text-premium-dark font-sans;
+  @apply bg-white text-revflow-blue font-sans;
 }
 
-h1, h2, h3, h4, h5, h6 {
-  @apply font-serif;
+h2 {
+  @apply text-[#1D4ED8] font-bold;
+}
+
+input:focus {
+  @apply ring-2 ring-[#1D4ED8] border-[#1D4ED8] outline-none;
+}
+
+@keyframes floatReview {
+  0%, 100% { transform: rotate(-8deg) translateY(0px); }
+  50% { transform: rotate(-4deg) translateY(-12px); }
+}
+
+.animate-float-review {
+  animation: floatReview 4s ease-in-out infinite;
+}
+
+@keyframes floatDot {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float-dot {
+  animation: floatDot 6s ease-in-out infinite;
 }

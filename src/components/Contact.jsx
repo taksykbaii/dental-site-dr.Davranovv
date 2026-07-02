@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Phone, MapPin, Clock, Instagram, Send } from 'lucide-react';
 
 const Contact = () => {

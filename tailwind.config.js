@@ -7,16 +7,18 @@ export default {
   theme: {
     extend: {
       colors: {
+        'revflow-blue': '#1D4ED8',
+        'revflow-light': '#DBEAFE',
         premium: {
-          gold: '#C5A059',
+          gold: '#1D4ED8',
           dark: '#1A1A1A',
           light: '#F8F8F8',
-          accent: '#2C3E50',
+          accent: '#1D4ED8',
         }
       },
       fontFamily: {
         sans: ['Inter', 'sans-serif'],
-        serif: ['Playfair Display', 'serif'],
+        serif: ['Inter', 'sans-serif'],
       }
     },
   },
