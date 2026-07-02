@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { motion } from 'framer-motion';
 import { Sparkles, Shield, Heart, Zap, Award, Star } from 'lucide-react';
 
